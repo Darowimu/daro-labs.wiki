@@ -1,0 +1,1 @@
+[Main site](https://darowimu.ddns.net) | [Development site](https://darowimu.glitch.me) | [Wiki](https://github.com/Darowimu/darowimu/wiki/)
